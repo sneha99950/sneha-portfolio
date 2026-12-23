@@ -1,0 +1,575 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Sneha.PM | QA Analyst / Software Tester</title>
+
+    <style>
+
+        
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #160B2E;
+    color: #FFFFFF;
+}
+
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #8B5CF6;
+    margin-bottom: 25px;
+}
+
+header {
+    background: #24143D;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    font-size: 25px;
+    color: #C4B5FD;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+nav a:hover {
+    color: #C4B5FD;
+    border-bottom: 2px solid #8B5CF6;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+.home {
+    text-align: center;
+    padding: 100px 20px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.home h1 {
+    color: #A78BFA;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home h3 {
+    color: #C4B5FD;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #8B5CF6;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #A78BFA;
+    transform: translateY(-3px);
+    box-shadow: 0 0 18px #8B5CF6;
+}
+
+.linkedin-btn {
+    background: #8B5CF6;
+}
+
+#themeBtn {
+    background: #8B5CF6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#topBtn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #8B5CF6;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+}
+
+.section {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #A78BFA;
+    margin-bottom: 20px;
+}
+
+#about .card p {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.card {
+    background: #24143D;
+    color: #FFFFFF;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 650px;
+    border-radius: 12px;
+    border: 1px solid #4C3270;
+    box-shadow: 0 3px 12px #0D061A;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 22px #8B5CF6;
+}
+
+.skill-description {
+    font-size: 17px;
+    color: #E9E4F5;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #24143D;
+    border: 1px solid #8B5CF6;
+    color: #FFFFFF;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: #8B5CF6;
+    transform: scale(1.08);
+    box-shadow: 0 0 12px #8B5CF6;
+    cursor: pointer;
+}
+
+footer {
+    background: #24143D;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .home {
+        padding: 60px 15px;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .home h3 {
+        font-size: 21px;
+    }
+
+    .profile-photo {
+        width: 130px;
+        height: 130px;
+    }
+}
+/* Light Theme */
+body.light-mode .skill-description {
+    color: #24143D;
+}
+body.light-mode {
+    background: #F5F3FF;
+    color: #24143D;
+}
+
+body.light-mode header,
+body.light-mode footer,
+body.light-mode .card {
+    background: #E9E1FF;
+    color: #24143D;
+}
+
+body.light-mode nav a,
+body.light-mode .card p,
+body.light-mode .skills span {
+    color: #24143D;
+}
+
+body.light-mode .skills span {
+    background: #E9E1FF;
+}
+
+body.light-mode .section h2,
+body.light-mode .home h1,
+body.light-mode .home h3 {
+    color: #6D28D9;
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h2>Sneha.PM</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#internship">Internship</a>
+<a href="#contact">Contact</a>
+</nav>
+        <button id="themeBtn">Light Mode</button>
+
+    </header>
+
+    <section class="home" id="home">
+
+        <h1>Hello, I'm Sneha!</h1>
+
+        <h3 id="typingText"></h3>
+
+        <p>
+            Welcome to my personal portfolio.
+            I am passionate about software testing
+            and learning new technologies.
+        </p>
+
+        <p id="dateTime"></p>
+
+        <a href="#about" class="btn">
+            Know More About Me
+        </a>
+
+    </section>
+
+    <section class="section" id="about">
+
+        <h2>About Me</h2>
+
+        <div class="card">
+
+                <p>
+    I am a <strong>QA Analyst / Software Tester</strong>
+    with 3 years of experience in Manual Testing,
+    ERP Application Testing, Mobile Application Testing,
+    and Product-Based Testing.
+
+    I have hands-on experience in Functional Testing,
+    Regression Testing, Smoke Testing, User Acceptance
+    Testing (UAT), Test Case Preparation, and Bug Reporting.
+
+    I have experience working with <strong>Postman</strong>
+    for API Testing, <strong>Jira</strong> for Bug Tracking
+    and Ticket Management, and <strong>SQL Queries</strong>
+    for Database Validation.
+
+    I also have basic knowledge of
+    <strong>Automation Testing using Selenium with Java.</strong>
+
+    In addition to testing, I have experience in
+    Software Installation and Website Creation.
+
+    I am passionate about improving software quality,
+    identifying defects, and delivering reliable,
+    user-friendly applications.
+</p>
+
+        </div>
+
+    </section>
+
+<section class="section" id="experience">
+
+    <h2>Work Experience</h2>
+
+    <div class="card">
+        <h3>Aalim Systems</h3>
+        <p>
+    Performed Functional, Regression, and UAT testing.
+    Prepared test cases and reported software defects.
+    Tested ERP, POS, Web, and Mobile applications.
+</p>
+        <p>QA Analyst</p>
+        <p>Present</p>
+    </div>
+
+    <div class="card">
+        <h3>MyG India Pvt Ltd</h3>
+        <p>
+    Performed Manual, Functional, and UI Testing
+    for ERP, POS, and Mobile applications.
+    Prepared test cases and reported bugs.
+    Tested customer loyalty and billing workflows.
+</p>
+        <p>Jr QA Analyst</p>
+        <p>September 2024 - April 2026</p>
+    </div>
+
+    <div class="card">
+        <h3>Qaptive Technologies Pvt Ltd Infopark Kochi</h3>
+
+        <p>
+    Performed Manual Testing for Web and Mobile
+    applications.
+    Created test cases and test plans.
+    Conducted Regression Testing and reported bugs.
+    Tested QRC Website and Loqqat applications.
+</p>
+        <p>Jr Software Tester</p>
+        <p>February 2023 - March 2024</p>
+    </div>
+
+</section>
+
+<section class="section" id="internship">
+
+    <h2>Software Testing Internship</h2>
+
+    <div class="card">
+        <h3>Luminar Technolab</h3>
+        <p>Software Testing Intern</p>
+        <p>6 Months</p>
+            <p>
+
+    Completed a 6-month Software Testing internship.
+    Learned Manual Testing and Automation Testing
+    using Selenium with Java.
+    Practiced Test Case Preparation and Bug Reporting.
+    Gained knowledge of JMeter, Jira, Postman,
+    and SQL Queries.
+
+        </p>
+        
+    </div>
+
+</section>
+
+    <section class="section" id="skills">
+
+        <h2>My Skills</h2>
+        <p class="skill-description">
+    My technical skills and testing knowledge.
+</p>
+
+        <div class="skills">
+
+    <span>Manual Testing</span>
+    <span>Functional Testing</span>
+    <span>Regression Testing</span>
+    <span>Smoke Testing</span>
+    <span>UAT</span>
+    <span>Test Case Preparation</span>
+    <span>Bug Reporting</span>
+    <span>Selenium with Java</span>
+    <span>JMeter</span>
+    <span>Jira</span>
+    <span>Postman</span>
+    <span>SQL Queries</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+
+</div>
+
+    </section>
+
+    <section class="section" id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="card">
+
+            <h3>Portfolio Website</h3>
+
+            <p>
+
+                Designed and developed my personal portfolio
+                website using HTML, CSS, and JavaScript.
+                This project helped me understand web development,
+                responsive design, and basic JavaScript.
+
+            </p>
+
+            <div class="skills">
+
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+</div>
+<a href="#home" class="btn">Back to Home</a>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <div class="card">
+
+<p>Location: Calicut, Kerala, India</p>
+<p>Email: snehasnez902@gmail.com</p>
+
+            <a href="mailto:snehasnez902@gmail.com" class="btn">
+    Email Me
+</a>
+
+<a href="https://www.linkedin.com/in/sneha-pm-8b4a8a249?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+   class="btn linkedin-btn"
+   target="_blank"
+rel="noopener noreferrer">
+    Visit My LinkedIn
+</a>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>© 2026 Sneha.PM | My Portfolio</p>
+
+    </footer>
+    <button id="topBtn" onclick="scrollToTop()">
+    ↑
+</button>
+    <script>
+
+    // Typing Animation
+    let text = "QA Analyst / Software Tester";
+    let index = 0;
+
+    function typingEffect() {
+        if (index < text.length) {
+            document.getElementById("typingText").innerHTML += text.charAt(index);
+            index++;
+            setTimeout(typingEffect, 150);
+        }
+    }
+
+    typingEffect();
+
+
+    // Live Date and Time
+    function showDateTime() {
+        let now = new Date();
+
+        document.getElementById("dateTime").innerHTML =
+            now.toLocaleString();
+    }
+
+    setInterval(showDateTime, 1000);
+    showDateTime();
+// Show / Hide Scroll Button
+window.onscroll = function() {
+    let topButton = document.getElementById("topBtn");
+
+    if (document.documentElement.scrollTop > 200) {
+        topButton.style.display = "block";
+    } else {
+        topButton.style.display = "none";
+    }
+};
+// Scroll to Top
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+    // Dark and Light Theme
+
+// Dark and Light Theme
+
+let themeBtn = document.getElementById("themeBtn");
+
+themeBtn.onclick = function() {
+
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+        themeBtn.innerHTML = "Dark Mode";
+    } else {
+        themeBtn.innerHTML = "Light Mode";
+    }
+
+};
+
+</script>
+
+</body>
+</html>
