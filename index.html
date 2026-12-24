@@ -63,9 +63,41 @@ nav a:hover {
 }
 
 .home {
-    text-align: center;
-    padding: 100px 20px;
+    padding: 70px 5%;
     animation: fadeIn 1.5s ease-in-out;
+}
+
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.home-content {
+    flex: 1;
+    min-width: 280px;
+}
+
+.home-image {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+}
+
+.home-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 15px;
+}
+.experience-image img,
+.projects-image img,
+.skills-image img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 10px auto 25px;
 }
 
 .home h1 {
@@ -219,6 +251,10 @@ html {
         flex-direction: column;
         text-align: center;
     }
+    .home-container {
+    flex-direction: column;
+    text-align: center;
+}
 
     nav a {
         display: inline-block;
@@ -297,23 +333,35 @@ body.light-mode .home h3 {
 
     <section class="home" id="home">
 
-        <h1>Hello, I'm Sneha!</h1>
+    <div class="home-container">
 
-        <h3 id="typingText"></h3>
+        <div class="home-content">
 
-        <p>
-            Welcome to my personal portfolio.
-            I am passionate about software testing
-            and learning new technologies.
-        </p>
+            <h1>Hello, I'm Sneha!</h1>
 
-        <p id="dateTime"></p>
+            <h3 id="typingText"></h3>
 
-        <a href="#about" class="btn">
-            Know More About Me
-        </a>
+            <p>
+                Welcome to my personal portfolio.
+                I am passionate about software testing
+                and learning new technologies.
+            </p>
 
-    </section>
+            <p id="dateTime"></p>
+
+            <a href="#about" class="btn">
+                Know More About Me
+            </a>
+
+        </div>
+
+        <div class="home-image">
+            <img src="images/home-cartoon.png" alt="QA Analyst working on a laptop">
+        </div>
+
+    </div>
+
+</section>
 
     <section class="section" id="about">
 
@@ -354,6 +402,9 @@ body.light-mode .home h3 {
 <section class="section" id="experience">
 
     <h2>Work Experience</h2>
+    <div class="experience-image">
+    <img src="images/experience-cartoon.png" alt="My Experience">
+</div>
 
     <div class="card">
         <h3>Aalim Systems</h3>
@@ -420,6 +471,9 @@ body.light-mode .home h3 {
     <section class="section" id="skills">
 
         <h2>My Skills</h2>
+        <div class="skills-image">
+    <img src="images/skills-cartoon.png" alt="My Software Testing Skills">
+</div>
         <p class="skill-description">
     My technical skills and testing knowledge.
 </p>
@@ -449,6 +503,9 @@ body.light-mode .home h3 {
     <section class="section" id="projects">
 
         <h2>My Projects</h2>
+        <div class="projects-image">
+    <img src="images/projects-cartoon.png" alt="Software Testing Projects">
+</div>
 
         <div class="card">
 
